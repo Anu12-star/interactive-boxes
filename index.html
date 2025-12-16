@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Interactive Boxes</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+    <h2 class="title">Choose Your Options</h2>
+
+    <div class="box" data-box="1">
+      <div class="box-header">
+        <span>Basic Plan</span>
+        <span class="price">$10</span>
+      </div>
+      <div class="box-content">
+        <div class="option-group">
+          <label>Color:</label>
+          <button>Red</button>
+          <button>Blue</button>
+          <button>Green</button>
+        </div>
+        <div class="option-group">
+          <label>Size:</label>
+          <button>S</button>
+          <button>M</button>
+          <button>L</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="box" data-box="2">
+      <div class="box-header">
+        <span>Standard Plan</span>
+        <span class="price">$20</span>
+      </div>
+      <div class="box-content">
+        <div class="option-group">
+          <label>Color:</label>
+          <button>Black</button>
+          <button>White</button>
+        </div>
+        <div class="option-group">
+          <label>Size:</label>
+          <button>M</button>
+          <button>L</button>
+          <button>XL</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="box" data-box="3">
+      <div class="box-header">
+        <span>Premium Plan</span>
+        <span class="price">$30</span>
+      </div>
+      <div class="box-content">
+        <div class="option-group">
+          <label>Color:</label>
+          <button>Gold</button>
+          <button>Silver</button>
+        </div>
+        <div class="option-group">
+          <label>Size:</label>
+          <button>L</button>
+          <button>XL</button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
